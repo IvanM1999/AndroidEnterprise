@@ -1,0 +1,38 @@
+# Gradle
+.gradle
+/build
+*.apk
+*.ap_
+
+# Local configuration file
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+
+# Windows
+Thumbs.db
+.DS_Store
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Generated API clients
+/src/main/java/openapi/
+
+# Kotlin/Java
+*.ktx
+*.class
+*.jar
+
+# Environment
+.env
+.env.local
+*.pem
+*.key

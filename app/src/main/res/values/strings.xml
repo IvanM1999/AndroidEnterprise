@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AMGE</string>
+    <string name="splash_title">AMGE</string>
+    <string name="splash_subtitle">Aplicativo Móvel de Gestão de Estoque</string>
+    
+    <!-- Login -->
+    <string name="email_hint">Email</string>
+    <string name="senha_hint">Senha</string>
+    <string name="btn_login">ENTRAR</string>
+    <string name="erro_email_vazio">Email não pode ser vazio</string>
+    <string name="erro_email_invalido">Email inválido</string>
+    <string name="erro_senha_vazia">Senha não pode ser vazia</string>
+    <string name="erro_senha_curta">Senha deve ter no mínimo 6 caracteres</string>
+    <string name="login_sucesso">Login realizado com sucesso!</string>
+    <string name="login_erro">Erro ao realizar login</string>
+    
+    <!-- Estoque -->
+    <string name="titulo_estoque">GESTÃO DE ESTOQUE</string>
+    <string name="valor_total">Valor Total</string>
+    <string name="quantidade_itens">Quantidade</string>
+    <string name="buscar_nome">Buscar por nome</string>
+    <string name="buscar_codigo">Buscar por código</string>
+    <string name="btn_adicionar">+ ADICIONAR</string>
+    <string name="btn_logout">Sair</string>
+    <string name="erro_carregar_itens">Erro ao carregar itens</string>
+    <string name="nenhum_item">Nenhum item encontrado</string>
+    
+    <!-- Item/Estoque -->
+    <string name="nome_item">Nome</string>
+    <string name="codigo_item">Código</string>
+    <string name="quantidade">Quantidade</string>
+    <string name="preco_unitario">Preço Unitário</string>
+    <string name="total">Total</string>
+    <string name="deletar">Deletar</string>
+</resources>
